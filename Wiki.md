@@ -6,6 +6,9 @@ We begonnen de sprint met het onderzoeken welke frameworks en CMS's er eigenlijk
 
 Na het kiezen van mijn CMS moest ik een framework kiezen. Ik zocht op internet welke frameworks goed samenwerken met sanity. Het bleek dat sanity met vrijwel elk framework werkt, maar de documentatie was groter bij een aantal frameworks, waaronder nuxt. Nuxt was nog niet gekozen door mijn team, dus de keuze was al snel gemaakt. Wat extra vertrouwen gaf in mijn keuze was dat ik hoorde dat nuxt qua werking op sveltekit leek, wat ik hiervoor ook al had gebruikt.
 
+## Ontwerpen
+Als ontwerp heb ik de pagina gebruikt die ik al eerder voor de opdrachtgever heb gemaakt.
+
 ## Proces setup
 Het opzetten van sanity en het verbinden van het CMS met nuxt, was een stuk lastiger dan ik van te voren gehoopt had. Marco, Trisjan en ik hadden allemaal problemen bij het opstarten van onze projecten en we hielpen elkaar op discord. De setup van sanity was heel simpel; je maakt via de terminal een nieuw sanityproject aan door `npm -y create sanity@latest` in te voeren en de stappen te doorlopen. Daarna wil je het project verbinden en hier begon de verwarring. De [documentatie](https://www.sanity.io/docs/connect-your-content-to-nuxt3) gaf aan dat je een github-repository moest clonen naar je code en vervolgens `npm install` en `npm i @nuxtjs/sanity` in de terminal moest invoeren. Jammergenoeg werkte dit niet en na veel zoeken waren we op de missende stap gekomen: het invoeren van `npx nuxi init` in de terminal.
 
@@ -53,4 +56,8 @@ Nu wordt het voorbeeld ingeladen op je frontend-pagina.
 
 ## Integreren
 Ik heb veel geprobeerd om deze repository live te krijgen. Na veel pogingen, vroeg ik advies aan Justus. Hij zei dat het misschien kwam doordat ik meerdere .gitignore files had in meerdere mappen. Op zijn advies maakte ik een nieuwe repository aan en zorgde ik dat ik maar 1 .gitignore had. Toen ik het probeerde te pushen kreeg ik deze melding (die ik voorheen ook al kreeg):
+
 ![image](https://github.com/IvarSchuyt/choices-choices-the-tech-stack/assets/112855849/24bfc2c6-32c3-45e1-8168-56bf2299307b)
+
+## Testen
+Toen ik goed op weg was met het maken van de pagina, deed ik een lighthouse test. Na het doen van een lighthouse test voor desktop en mobiel schrok ik een beetje. De performance van mijn pagina was erg slecht. Ook kon de accessibility een stuk beter. Nadat ik dit probleem aan Marco vertelde, zei hij dat ik gewoon handmatig een head (met een language en een title) in mijn pagina kon zetten. Dit loste al mijn problemen in 1 klap op.

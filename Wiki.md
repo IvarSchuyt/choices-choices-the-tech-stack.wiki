@@ -1,7 +1,7 @@
 # Mijn tech-stack
 Ik gebruik deze sprint het CMS 'sanity.io' en de framework 'nuxt.js'.
 
-## Keuze
+## Keuze/Analyse
 We begonnen de sprint met het onderzoeken welke frameworks en CMS's er eigenlijk zijn. Ik keek eerst naar de bekendste, maar degene die me het meeste opviel was het CMS 'sanity.io'. Ik zocht er wat meer informatie over op en het zag er best overzichtelijk uit. De voordelen van dit CMS komen aardig overeen met hygraph, wat we hiervoor gebruikt hebben. Dit zijn voordelen zoals: realtime-collaboration, eenvoudige integratie met frameworks en het maken van custom document types. 
 
 Na het kiezen van mijn CMS moest ik een framework kiezen. Ik zocht op internet welke frameworks goed samenwerken met sanity. Het bleek dat sanity met vrijwel elk framework werkt, maar de documentatie was groter bij een aantal frameworks, waaronder nuxt. Nuxt was nog niet gekozen door mijn team, dus de keuze was al snel gemaakt. Wat extra vertrouwen gaf in mijn keuze was dat ik hoorde dat nuxt qua werking op sveltekit leek, wat ik hiervoor ook al had gebruikt.
@@ -50,3 +50,7 @@ const { data } = useSanityQuery(query);
 ```
 Nu wordt het voorbeeld ingeladen op je frontend-pagina.
 ![image](https://github.com/IvarSchuyt/choices-choices-justify-your-tech-stack/assets/112855849/9d93f674-d9a4-49cc-b196-edd2c2078030)
+
+## Integreren
+Ik heb veel geprobeerd om deze repository live te krijgen. Na veel pogingen, vroeg ik advies aan Justus. Hij zei dat het misschien kwam doordat ik meerdere .gitignore files had in meerdere mappen. Op zijn advies maakte ik een nieuwe repository aan en zorgde ik dat ik maar 1 .gitignore had. Toen ik het probeerde te pushen kreeg ik deze melding (die ik voorheen ook al kreeg):
+![image](https://github.com/IvarSchuyt/choices-choices-the-tech-stack/assets/112855849/24bfc2c6-32c3-45e1-8168-56bf2299307b)

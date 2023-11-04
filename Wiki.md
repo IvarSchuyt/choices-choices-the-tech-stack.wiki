@@ -61,3 +61,7 @@ Ik heb veel geprobeerd om deze repository live te krijgen. Na veel pogingen, vro
 
 ## Testen
 Toen ik goed op weg was met het maken van de pagina, deed ik een lighthouse test. Na het doen van een lighthouse test voor desktop en mobiel schrok ik een beetje. De performance van mijn pagina was erg slecht. Ook kon de accessibility een stuk beter. Nadat ik dit probleem aan Marco vertelde, zei hij dat ik gewoon handmatig een head (met een language en een title) in mijn pagina kon zetten. Dit loste al mijn problemen in 1 klap op.
+
+![image](https://github.com/IvarSchuyt/choices-choices-the-tech-stack/assets/112855849/20b7a6aa-44df-4e07-bead-95d92b7df797)
+![image](https://github.com/IvarSchuyt/choices-choices-the-tech-stack/assets/112855849/bdffe717-0a9f-4990-8a82-6988cc2e1b39)
+
